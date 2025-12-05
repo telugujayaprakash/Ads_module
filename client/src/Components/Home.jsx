@@ -21,11 +21,7 @@ function Home () {
             videos.length > 0 &&
             videos.map((video, index) => {
               return (
-                <Link
-                  to={`/${video.id}`}
-                  state={{ link: video.videoUrl }}
-                  key={index}
-                >
+                <Link to={`/${video.id}`} key={index}>
                   <div className='rounded-3xl bg-white shadow-lg m-5 hover:scale-105 transform duration-200 hover:outline-5 hover:outline-pink-200'>
                     <img
                       src={video.thumbnailUrl}
